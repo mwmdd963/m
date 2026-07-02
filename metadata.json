@@ -1,0 +1,7 @@
+{
+  "name": "الفائز للعقارات",
+  "description": "موقع احترافي لمكتب الفائز للعقارات لعرض العقارات والتواصل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
